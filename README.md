@@ -1,20 +1,20 @@
 # Hi 👋, I'm Akanksha Manral
 
-### 📊 Data Analyst | Python | SQL | Power BI | Excel | Data Analytics
+### Data Analyst | Python | SQL | Power BI | Excel
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=800&lines=Data+Analyst;Python+%7C+SQL+%7C+Power+BI;Advanced+Excel+%7C+DAX+%7C+Power+Query;Turning+Data+into+Business+Insights" alt="Typing SVG" />
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=manralakanksha37-dot&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/manralakanksha37-dot?label=Followers&style=flat" alt="followers" />
+  <img src="https://img.shields.io/github/stars/manralakanksha37-dot?label=Stars&style=flat" alt="stars" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=manralakanksha37-dot&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/manralakanksha37-dot?style=for-the-badge&color=blue" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/manralakanksha37-dot?style=for-the-badge&color=yellow" alt="Stars" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=650&lines=Data+Analyst;Power+BI+Developer;Python+%7C+SQL+%7C+Excel;Turning+Data+Into+Insights" alt="Typing SVG" />
 </p>
 
 ---
 
-# 👩‍💻 About Me
+## 👩‍💻 About Me
 
 🎓 **BCA graduate** with a strong interest in Data Analytics and Business Intelligence.
 
@@ -32,221 +32,239 @@
 
 💬 Ask me about **SQL, Python, Power BI, Excel & Data Analytics**.
 
-📫 Reach me at: **[manralakanksha829@gmail.com](mailto:manralakanksha829@gmail.com)**
+📫 Reach me at: [**manralakanksha829@gmail.com**](mailto:manralakanksha829@gmail.com)
 
 ⚡ I enjoy discovering patterns in data and turning them into actionable business insights.
 
 ---
 
-# 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-## 💻 Programming & Query Languages
+### Programming & Database
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,mysql" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,mysql" />
 </p>
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
+### Data Analytics & Visualization
 
----
-
-## 📊 Data Analytics & Visualization
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python" />
+<p align="left">
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/Power%20Query-742774?style=for-the-badge&logo=microsoft&logoColor=white" />
+<img src="https://img.shields.io/badge/DAX-107C41?style=for-the-badge&logo=microsoft&logoColor=white" />
 </p>
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)
-![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=python\&logoColor=white)
+### Python Libraries
+
+<p align="left">
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
+</p>
 
 ---
 
-## 📐 Power BI Skills
+## 🔄 My Data Analytics Workflow
 
-![Power Query](https://img.shields.io/badge/Power%20Query-68217A?style=for-the-badge)
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)
-![Data Modeling](https://img.shields.io/badge/Data%20Modeling-0078D4?style=for-the-badge)
-![ETL](https://img.shields.io/badge/ETL-5C2D91?style=for-the-badge)
-
-* Power Query
-* DAX
-* Data Modeling
-* Star Schema
-* KPI Development
-* Dashboard Development
-* Data Transformation
-* Report Automation
-
----
-
-# 📌 Core Skills
-
-| Category            | Skills                                           |
-| ------------------- | ------------------------------------------------ |
-| 📊 Data Analysis    | Data Cleaning, EDA, Data Validation              |
-| 🐍 Python           | Pandas, NumPy, Matplotlib                        |
-| 🗄️ SQL             | Queries, Joins, CTEs, Aggregations               |
-| 📈 Power BI         | DAX, Power Query, Data Modeling                  |
-| 📑 Excel            | Advanced Excel, Pivot Tables, Dashboards         |
-| 📊 Visualization    | Power BI, Excel, Matplotlib                      |
-| 📋 Reporting        | MIS Reports, KPI Reports, Business Reports       |
-| 🤖 Machine Learning | Regression, Data Preprocessing, Model Evaluation |
+```text
+Raw Data
+   ↓
+Data Collection
+   ↓
+Data Cleaning
+   ↓
+Exploratory Data Analysis
+   ↓
+Data Modeling
+   ↓
+DAX / SQL Analysis
+   ↓
+Dashboard & Visualization
+   ↓
+Business Insights
+   ↓
+Data-Driven Decisions
+```
 
 ---
 
-# 🚀 Featured Projects
+## 📊 Featured Projects
 
-## 📈 NIFTY 50 — Power BI Dashboard
+### 📈 NIFTY 50 Market Analysis — Power BI
 
-A comprehensive Power BI dashboard analyzing **21 years of NIFTY 50 market data**.
+**Tools:** Power BI | Power Query | DAX | Excel
 
-### 🔹 Project Highlights
-
-* 📂 Combined **50+ CSV files** using Power Query Folder Connector
-* 🧹 Performed data cleaning and transformation
-* ⭐ Built a **Star Schema data model**
-* 📊 Created interactive dashboards
-* 📐 Developed **DAX measures and KPIs**
-* 📅 Analyzed long-term market trends
-* 📈 Designed multiple dashboard pages for business insights
-
-**Tech Stack:**
-`Power BI` `Power Query` `DAX` `Excel` `Data Modeling`
+* Combined **50+ CSV files** using Power Query Folder Connector.
+* Analyzed approximately **21 years of NIFTY 50 data**.
+* Designed a **Star Schema** data model.
+* Created **8+ DAX measures** for business and market analysis.
+* Built a **3-page interactive Power BI dashboard**.
+* Developed KPIs and visualizations to identify market trends and patterns.
 
 ---
 
-## 🏥 Insurance Cost Prediction
+### 🏥 Insurance Cost Prediction — Machine Learning
 
-A Machine Learning project focused on predicting insurance costs based on customer and demographic information.
+**Tools:** Python | Pandas | NumPy | Matplotlib | Scikit-learn
 
-### 🔹 Project Highlights
-
-* 🧹 Data preprocessing and cleaning
-* 🔍 Exploratory Data Analysis
-* 📊 Data visualization
-* 🤖 Machine Learning model development
-* 📏 Model evaluation using regression metrics
-
-**Tech Stack:**
-`Python` `Pandas` `NumPy` `Matplotlib` `Scikit-learn`
+* Performed data cleaning and preprocessing.
+* Conducted **Exploratory Data Analysis (EDA)**.
+* Analyzed relationships between customer attributes and insurance costs.
+* Built a machine learning model for insurance cost prediction.
+* Evaluated model performance using appropriate regression metrics.
 
 ---
 
-# 📊 GitHub Statistics
+## 📋 Data Analytics Toolkit
+
+| Area                     | Tools / Skills                                 |
+| ------------------------ | ---------------------------------------------- |
+| 📊 Spreadsheet Analysis  | Advanced Excel, Pivot Tables, XLOOKUP, VLOOKUP |
+| 🧹 Data Cleaning         | Excel, Power Query, Pandas                     |
+| 🗄️ Database             | SQL, MySQL                                     |
+| 📈 Visualization         | Power BI, Excel, Matplotlib                    |
+| 🧮 Data Analysis         | Python, Pandas, NumPy                          |
+| 📐 Business Intelligence | KPIs, Reports, Dashboards                      |
+| 🧠 Machine Learning      | Regression, EDA, Model Evaluation              |
+| 🏗️ Data Modeling        | Star Schema, Relationships, DAX                |
+
+---
+
+## 💼 What I Can Do
+
+* 📊 Build interactive **Power BI dashboards**
+* 🧹 Clean and transform raw datasets
+* 🔍 Perform **data analysis and EDA**
+* 🧮 Write SQL queries for data extraction
+* 📈 Create business reports and KPIs
+* 📑 Automate Excel-based reporting
+* 🐍 Analyze datasets using Python
+* 🧠 Build basic machine learning models
+* 🔄 Transform data using Power Query
+* 🧩 Create DAX measures and calculations
+
+---
+
+## 🔥 Contribution Streak
 
 <p align="center">
-  <img 
-    src="https://github-readme-stats.vercel.app/api?username=manralakanksha37-dot&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
-    height="180"
-  />
-
-<img 
- src="https://github-readme-stats.vercel.app/api/top-langs/?username=manralakanksha37-dot&layout=compact&theme=tokyonight&hide_border=true"
- height="180"
-/>
-
+  <img src="https://streak-stats.demolab.com?user=manralakanksha37-dot&theme=default&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
 
-# 📈 GitHub Activity
+## 📅 GitHub Contribution Chart
 
 <p align="center">
-  <img 
-    src="https://github-readme-activity-graph.vercel.app/graph?username=manralakanksha37-dot&theme=tokyo-night&hide_border=true&area=true"
-    width="95%"
-  />
+  <img src="https://ghchart.xqsit94.in/manralakanksha37-dot" alt="GitHub Contribution Chart" />
 </p>
 
 ---
 
-# 🔥 GitHub Streak
+## 🌱 Currently Learning
 
-<p align="center">
-  <img 
-    src="https://streak-stats.demolab.com?user=manralakanksha37-dot&theme=tokyonight&hide_border=true"
-    width="70%"
-  />
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-  <img 
-    src="https://github-profile-trophy.vercel.app/?username=manralakanksha37-dot&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7"
-    width="95%"
-  />
-</p>
+| Technology          | Focus                           |
+| ------------------- | ------------------------------- |
+| 🐍 Python           | Advanced Data Analysis          |
+| 🤖 Machine Learning | Regression & Model Building     |
+| ☁️ AWS              | Cloud Fundamentals              |
+| 🗄️ SQL             | Advanced Queries & Optimization |
+| ⚙️ Data Engineering | ETL & Data Pipelines            |
+| 🔄 Apache Spark     | Big Data Processing             |
 
 ---
 
-# 🐍 Contribution Snake
+## 🗺️ Career Roadmap
 
-<p align="center">
-  <img 
-    src="https://raw.githubusercontent.com/manralakanksha37-dot/manralakanksha37-dot/output/github-contribution-grid-snake.svg"
-    alt="GitHub Contribution Snake"
-  />
-</p>
-
----
-
-# 🎯 Career Goal
-
-My goal is to grow as a **Data Analyst** and gradually transition into **Data Engineering**, combining analytics, programming, databases, and cloud technologies to build scalable data-driven solutions.
-
-I am continuously improving my skills in **SQL, Python, Power BI, Data Engineering, Cloud Technologies, and Machine Learning**.
+```text
+Data Analyst
+     ↓
+Advanced Analytics
+     ↓
+Cloud & AWS
+     ↓
+Data Engineering
+     ↓
+Data Engineer
+```
 
 ---
 
-# 🌱 Currently Learning
+## 📌 Analytics Skill Focus
 
-* 🤖 Machine Learning
-* ☁️ Cloud & Data Engineering
-* 🗄️ Advanced SQL
-* 🐍 Advanced Python
-* 📊 Advanced Power BI
-* 🔄 ETL & Data Pipelines
+```text
+Python            █████████████████░░░
+SQL               ████████████████░░░░
+Power BI          ██████████████████░░
+Advanced Excel    ██████████████████░░
+Power Query       █████████████████░░░
+DAX               ███████████████░░░░░
+Data Modeling     ██████████████░░░░░░
+Machine Learning  ███████████░░░░░░░░░
+Data Engineering  ████████░░░░░░░░░░░░
+```
+
+*Skill bars represent my current learning focus, not formal proficiency scores.*
 
 ---
 
-# 🌐 Connect With Me
+## 🤝 Open To
 
-<p align="center">
+* Data Analyst opportunities
+* Business Intelligence projects
+* Power BI projects
+* Data Analytics collaborations
+* Freelance analytics projects
+* Machine Learning projects
+* Data Engineering learning opportunities
 
+---
+
+## 📫 Connect With Me
+
+<p align="left">
 <a href="mailto:manralakanksha829@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-
-<a href="https://github.com/manralakanksha37-dot">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
 </p>
 
 ---
 
-# 💡 Quote
+## 💡 My Approach to Data
 
-<p align="center">
+> **Collect → Clean → Analyze → Visualize → Understand → Take Action**
 
-> **"Data is the new oil, but insights are the real value."**
+I believe that good data analysis is not only about creating charts and reports.
 
-</p>
+It's about finding the **story behind the data** and converting it into insights that can help businesses make better decisions.
+
+---
+
+## ⚡ My Workflow
+
+```text
+📥 Collect Data
+      ↓
+🧹 Clean Data
+      ↓
+🔎 Explore Data
+      ↓
+🧮 Analyze Data
+      ↓
+📊 Visualize Data
+      ↓
+💡 Generate Insights
+      ↓
+🚀 Support Decisions
+```
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,100:8A2BE2&height=120&section=footer"/>
+  <i>“Turning data into insights, and insights into impact.”</i>
 </p>
 
 <p align="center">
-  ⭐ <b>Thanks for visiting my profile!</b>
-  <br>
-  🚀 Feel free to explore my repositories and projects.
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=100&section=footer" />
 </p>
